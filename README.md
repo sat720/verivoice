@@ -11,6 +11,7 @@
 > - **In our Round 2 YouTube Demo Video (and optional hosted Vercel link):** We demonstrate **`Gemini AI`** mode (`GEMINI_API_KEY` configured as a private server environment variable) processing live raw multilingual voice recordings (`MediaRecorder` audio) directly.
 > - **When Judges Run `docker compose up --build` (Zero `.env` / Zero API Keys):** The container starts cleanly on **[http://localhost:3000](http://localhost:3000)** with **no `.env` file and no secret keys**. Because `GEMINI_API_KEY` is omitted, VeriVoice automatically activates our built-in offline **`Local Engine`** (`server/services/localVoiceEngine.js`) so every workflow works out of the box, while the top-bar switcher transparently displays **`Local Engine`** | **`Gemini AI (Key Not Set)`** (clicking `Gemini AI (Key Not Set)` shows a non-blocking message rather than crashing or blocking the user).
 > - **Interactive Mode Switcher:** Even when `GEMINI_API_KEY` is configured, users can switch live between **`Gemini AI`** and **`Local Engine`** in the top navbar to compare or demonstrate offline fallback behavior.
+> - **Prototype Language Scope vs. Auto-Detect:** With **Auto-Detect** enabled (`Gemini AI` mode), VeriVoice can detect and process *any* spoken Indian language or code-mixed speech automatically. For this Round 2 prototype and demo, we intentionally kept a focused set of **3 primary languages** (`English`, `Telugu / Tenglish`, and `Hindi / Hinglish`) for the offline mic hints, deterministic local vocabulary, and 3 one-click Sample Voice presets.
 
 ---
 
