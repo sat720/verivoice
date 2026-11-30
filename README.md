@@ -73,7 +73,7 @@ This repository includes [vercel.json](vercel.json) and serverless API handler [
 1. Import `https://github.com/sat720/verivoice` in Vercel (Framework Preset: **Vite**).
 2. *(Optional)* Add `GEMINI_API_KEY` under **Project Settings → Environment Variables** to enable live Gemini AI mode on the deployed link (leave blank for Local Engine mode).
 3. Click **Deploy** — Vercel builds `dist/` and serves all `/api/*` endpoints via `/api/index.js` using ephemeral `/tmp` JSON seeding.
-
+4. Vercel deployed link: https://verivoice-nine.vercel.app/
 ---
 
 ## 3. Judge Walkthrough (2-Minute Test Flow)
