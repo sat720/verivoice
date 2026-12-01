@@ -1,6 +1,6 @@
 # VeriVoice — Voice-First Loan Field Verification (CPV / FI)(demo link at line 3)
 
-**Updated Demo Video Link:** [Watch Working Demo (YouTube)](https://youtu.be/JhnUUe1PLzc)  
+**Updated Demo Video Link:** [Watch Working Demo](https://drive.google.com/file/d/1_gwdY483QpqZi26-ni2_s4eD3PWPi4oO/view)  
 **(Note: Our originally submitted YouTube link was unexpectedly flagged by YouTube's automated filter after submission; appeal is in progress.)**
 
 
