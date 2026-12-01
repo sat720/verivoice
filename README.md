@@ -1,5 +1,9 @@
 # VeriVoice — Voice-First Loan Field Verification (CPV / FI)
 
+**Updated Demo Video Link:** [Watch Working Demo (YouTube)](https://youtu.be/JhnUUe1PLzc)  
+**(Note: Our originally submitted YouTube link was unexpectedly flagged by YouTube's automated filter after submission; appeal is in progress.)**
+
+
 **Hackathon:** Scaler × Wispr Flow *"India Runs on Voice"* (Round 2 Prototype)  
 **Theme Track:** Livelihoods & Small Business  
 
